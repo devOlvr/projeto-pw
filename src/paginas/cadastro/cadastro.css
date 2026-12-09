@@ -1,0 +1,42 @@
+@import url('../login/login.css');
+
+.lista-etapas {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0;
+}
+
+.lista-etapas li {
+    margin-bottom: 10px;
+}
+
+.numero-etapa {
+    display: inline-block;
+    width: 26px;
+    height: 26px;
+    line-height: 26px;
+    text-align: center;
+    border-radius: 50%;
+    background-color: var(--cor-bolinha);
+    color: var(--cor-texto-bolinha);
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+.campos-lado-a-lado {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.campos-lado-a-lado .campo {
+    flex: 1;
+    min-width: 180px;
+}
+
+.dica {
+    display: block;
+    font-size: 13px;
+    margin-top: -10px;
+    margin-bottom: 10px;
+}

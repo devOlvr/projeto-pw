@@ -1,0 +1,161 @@
+.apresentacao {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: center;
+    padding: 40px 0;
+}
+
+.apresentacao-texto, .exemplo {
+    flex: 1;
+    min-width: 280px;
+}
+
+.destaque-texto {
+    font-size: 18px;
+}
+
+.apresentacao-botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.apresentacao-nota {
+    font-size: 14px;
+}
+
+.exemplo {
+    margin: 0;
+}
+
+.exemplo-codigo, .exemplo-pagina {
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+    padding: 12px;
+    background-color: var(--cor-cartao);
+    color: var(--cor-texto);
+}
+
+.exemplo-codigo pre {
+    margin: 8px 0 0;
+    white-space: pre-wrap;
+}
+
+.exemplo-arquivo {
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+.codigo-tag {
+    color: var(--cor-tag);
+}
+
+.codigo-atributo {
+    color: var(--cor-atributo);
+}
+
+.codigo-valor {
+    color: var(--cor-valor);
+}
+
+.exemplo-resultado {
+    margin-top: 12px;
+}
+
+.exemplo-pagina {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 8px;
+}
+
+.exemplo figcaption {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.modulos {
+    padding: 30px 0;
+}
+
+.trilha {
+    list-style: none;
+    padding: 0;
+}
+
+.trilha li {
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 15px;
+    background-color: var(--cor-cartao);
+}
+
+.trilha h3 {
+    margin: 10px 0 5px;
+}
+
+.trilha p {
+    margin: 0 0 10px;
+}
+
+.trilha-numero {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    text-align: center;
+    border-radius: 50%;
+    background-color: var(--cor-bolinha);
+    color: var(--cor-texto-bolinha);
+    font-weight: bold;
+}
+
+.trilha-tempo {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.como-funciona {
+    padding: 30px 0;
+}
+
+.lista-como-funciona {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.lista-como-funciona div {
+    flex: 1;
+    min-width: 220px;
+}
+
+.lista-como-funciona dt {
+    font-weight: bold;
+}
+
+.lista-como-funciona dd {
+    margin: 5px 0 0;
+}
+
+.contato {
+    padding: 30px 0;
+}
+
+.contato-conteudo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.contato-conteudo > div, .formulario-contato {
+    flex: 1;
+    min-width: 280px;
+}
+
+.campo textarea {
+    height: 110px;
+}

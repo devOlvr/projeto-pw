@@ -1,0 +1,234 @@
+:root {
+    --cor-fundo: #f8f9fa;
+    --cor-cartao: #ffffff;
+    --cor-texto: #212529;
+    --cor-borda: #dee2e6;
+    --cor-destaque: #2b6f5e;
+    --cor-hover-link: #0b6bcb;
+    --cor-botao: #ffffff;
+    --cor-texto-botao: #212529;
+    --cor-borda-botao: #ced4da;
+    --cor-hover-botao: #e9ecef;
+    --cor-bolinha: #2b6f5e;
+    --cor-texto-bolinha: #ffffff;
+    --cor-tag: #b02a37;
+    --cor-atributo: #1c5fa8;
+    --cor-valor: #1f7a45;
+}
+
+body.modo-noturno {
+    --cor-fundo: #121417;
+    --cor-cartao: #1e2227;
+    --cor-texto: #e4e6eb;
+    --cor-borda: #2f353d;
+    --cor-destaque: #8fd3c0;
+    --cor-hover-link: rgb(21, 158, 221);
+    --cor-botao: #1e2227;
+    --cor-texto-botao: #e4e6eb;
+    --cor-borda-botao: #2f353d;
+    --cor-hover-botao: #2a3037;
+    --cor-bolinha: #8fd3c0;
+    --cor-texto-bolinha: #121417;
+    --cor-tag: #ff8a94;
+    --cor-atributo: #7fb4ea;
+    --cor-valor: #8fcf9f;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Figtree', sans-serif;
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo);
+    margin: 20px;
+    min-height: 100vh;
+}
+
+h1, h2 {
+    font-family: 'Unbounded', sans-serif;
+}
+
+.conteiner {
+    width: 90%;
+    margin: auto;
+}
+
+.desativado {
+    display: none;
+}
+
+.botao-tema {
+    position: fixed;
+    right: 15px;
+    bottom: 15px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.botao-tema svg {
+    width: 22px;
+    height: 22px;
+}
+
+.barra-navegacao {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--cor-texto);
+    text-decoration: none;
+    font-weight: bold;
+    font-family: 'Unbounded', sans-serif;
+    font-size: 20px;
+}
+
+.marca-logo img {
+    width: 50px;
+    height: auto;
+    display: block;
+}
+
+.lista-menu {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+.lista-menu a {
+    color: var(--cor-texto);
+    text-decoration: none;
+}
+
+.lista-menu a:hover {
+    color: var(--cor-hover-link);
+}
+
+.lista-menu .pagina-atual {
+    font-weight: bold;
+    color: var(--cor-destaque);
+}
+
+.lista-menu .botao-destaque {
+    padding: 6px 14px;
+    border-radius: 8px;
+}
+
+.botao-menu {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.botao-menu span {
+    display: block;
+    width: 24px;
+    height: 3px;
+    margin: 5px 0;
+    background-color: var(--cor-texto);
+}
+
+.botao {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.botao-principal,
+.botao-secundario,
+.lista-menu .botao-destaque,
+.botao-tema {
+    background-color: var(--cor-botao);
+    color: var(--cor-texto-botao);
+    border: 1px solid var(--cor-borda-botao);
+}
+
+.botao-principal:hover,
+.botao-secundario:hover,
+.lista-menu .botao-destaque:hover,
+.botao-tema:hover {
+    background-color: var(--cor-hover-botao);
+    color: var(--cor-texto-botao);
+}
+
+.botao-largo {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.campo input, .campo textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid var(--cor-borda);
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    margin-bottom: 15px;
+    box-sizing: border-box;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+.campo input:focus, .campo textarea:focus {
+    border-color: var(--cor-destaque);
+    outline: none;
+}
+
+.rodape {
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 30px;
+    border-top: 1px solid var(--cor-borda);
+}
+
+@media (max-width: 700px) {
+    .botao-menu {
+        display: block;
+    }
+
+    .lista-menu {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        position: absolute;
+        top: 70px;
+        right: 5%;
+        width: 200px;
+        padding: 16px;
+        background-color: var(--cor-cartao);
+        border: 1px solid var(--cor-borda);
+        border-radius: 8px;
+        z-index: 5;
+    }
+
+    .lista-menu.ativo {
+        display: flex;
+    }
+}
